@@ -123,10 +123,10 @@ impl Game {
         }
         if self.page == Page::Home {
             let size = 116.;
-            c.big("GIPFEL", x - 3., y + 205., size, WHITE);
+            c.big("DIEGO ", x - 3., y + 205., size, WHITE);
             c.big(
-                "STURM",
-                x - 3. + c.width(1, "GIPFEL", size),
+                "ALPIN",
+                x - 3. + c.width(1, "DIEGO ", size),
                 y + 205.,
                 size,
                 FIRE,
