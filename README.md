@@ -1,3 +1,6 @@
+> **Diego Alpin** ist eine private, veränderte Fassung von [Gipfelsturm](https://github.com/LeDaniii/Gipfelsturm) von LeDaniii.
+> Nicht kommerziell, keine offizielle Version. Es gilt die [Lizenz des Originals](LICENSE.txt). Die Beschreibung und die Downloads unten gehören zum Original.
+
 <h1 align="center">Gipfelsturm</h1>
 <p align="center">
   <strong>12 Abfahrten · 7 Slaloms · Geisterduelle · KI-Weltcup</strong><br>

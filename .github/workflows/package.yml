@@ -1,4 +1,4 @@
-name: Gipfelsturm · Downloadpakete
+name: Diego Alpin · Downloadpakete
 on:
   workflow_dispatch:
     inputs:
@@ -11,7 +11,7 @@ permissions:
   actions: read
   contents: write
 
-concurrency: gipfelsturm-release
+concurrency: diego-alpin-release
 
 jobs:
   package:
@@ -47,5 +47,5 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           gh release create "v$VERSION" dist/* --draft --target "$GITHUB_SHA" \
-            --title "Gipfelsturm $VERSION · Unter Flutlicht" \
+            --title "Diego Alpin $VERSION · Unter Flutlicht" \
             --notes-file ".github/releases/v$VERSION.md"

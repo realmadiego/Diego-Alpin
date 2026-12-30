@@ -55,13 +55,13 @@ impl Default for Options {
 fn path() -> Option<PathBuf> {
     // Bestehende Optionen bleiben in der bisherigen Konfigurationsdatei.
     if let Some(p) = crate::profile::local_app_data() {
-        return Some(p.join("Gipfelsturm/Optionen.cfg"));
+        return Some(p.join("Diego-Alpin/Optionen.cfg"));
     }
     let base = std::env::var_os("XDG_CONFIG_HOME")
         .map(PathBuf::from)
         .filter(|p| p.is_absolute())
         .or_else(|| Some(PathBuf::from(std::env::var_os("HOME")?).join(".config")))?;
-    Some(base.join("Gipfelsturm/Optionen.cfg"))
+    Some(base.join("Diego-Alpin/Optionen.cfg"))
 }
 
 impl Game {

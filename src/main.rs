@@ -104,7 +104,7 @@ impl ApplicationHandler for App {
             }
         }
         let attrs = Window::default_attributes()
-            .with_title("Gipfelsturm · Alpinrennen")
+            .with_title("Diego Alpin · Alpinrennen")
             .with_window_icon(
                 winit::window::Icon::from_rgba(
                     include_bytes!(concat!(env!("OUT_DIR"), "/logo.rgba")).to_vec(),
@@ -321,7 +321,7 @@ impl ApplicationHandler for App {
             let file = rfd::FileDialog::new()
                 .set_parent(p.window.as_ref())
                 .set_title("Fahrt oder Fahrtenpaket importieren")
-                .add_filter("Gipfelsturm", &["gst", "gstpack"])
+                .add_filter("Diego Alpin", &["gst", "gstpack"])
                 .pick_file();
             p.keys.clear();
             p.last = Instant::now();
@@ -1149,8 +1149,8 @@ fn report_error() {
             flags: u32,
         ) -> i32;
     }
-    let title: Vec<u16> = "Gipfelsturm\0".encode_utf16().collect();
-    let text:Vec<u16>="Das Spiel wurde unerwartet beendet.\n\nBei Grafikproblemen mit --dx12 --sparmodus starten.\nFehlerdetails unter %LOCALAPPDATA%\\Gipfelsturm\\Fehler.txt\0".encode_utf16().collect();
+    let title: Vec<u16> = "Diego Alpin\0".encode_utf16().collect();
+    let text:Vec<u16>="Das Spiel wurde unerwartet beendet.\n\nBei Grafikproblemen mit --dx12 --sparmodus starten.\nFehlerdetails unter %LOCALAPPDATA%\\Diego-Alpin\\Fehler.txt\0".encode_utf16().collect();
     // Beide nullterminierten Puffer bleiben während des synchronen Aufrufs gültig.
     unsafe {
         MessageBoxW(std::ptr::null_mut(), text.as_ptr(), title.as_ptr(), 0x10);

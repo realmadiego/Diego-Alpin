@@ -1,4 +1,4 @@
-name: Gipfelsturm · Desktop
+name: Diego Alpin · Desktop
 run-name: Desktop · ${{ github.ref_name }}
 on:
   push:
@@ -48,10 +48,21 @@ jobs:
           mkdir -p out
           dir=target/${{ matrix.target }}/release
           if [ "$RUNNER_OS" = Windows ]; then
-            cp "$dir/gipfelsturm.exe" out/Gipfelsturm.exe
+            cp "$dir/gipfelsturm.exe" out/Diego-Alpin.exe
           else
-            cp "$dir/gipfelsturm" out/gipfelsturm
+            cp "$dir/gipfelsturm" out/diego-alpin
           fi
+          # Streckenmusik und Lizenzhinweise beilegen, damit das Paket direkt spielbar ist.
+          eval "$(sed -n '/^music=(/,/^)/p' .github/package.sh)"
+          mkdir -p out/assets
+          for song in "${music[@]}"; do cp "assets/$song" out/assets/; done
+          cp assets/Barlow-Lizenz.txt SPIELEN.txt LICENSE.txt LIZENZEN.txt QUELLEN.txt LIZENZEN-RUST.txt out/
+          cp -R lizenzen out/
+          for data in art/*/DATEN.txt; do
+            track=${data%/*}
+            mkdir -p "out/$track"
+            cp "$track"/*.txt "$track"/*.csv "out/$track/"
+          done
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: ${{ matrix.target }}
@@ -67,4 +78,4 @@ jobs:
           mkdir -p "$RUNNER_TEMP/xdg"
           chmod 700 "$RUNNER_TEMP/xdg"
           export XDG_RUNTIME_DIR="$RUNNER_TEMP/xdg"
-          xvfb-run -a ./out/gipfelsturm --smoke --sparmodus
+          xvfb-run -a ./out/diego-alpin --smoke --sparmodus

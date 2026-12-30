@@ -1,4 +1,4 @@
-# Gipfelsturm · Handbuch
+# Diego Alpin · Handbuch
 
 [Zum Spiel](README.md) · [Kurzanleitung](SPIELEN.txt) · [Abfahrten](ABFAHRTEN.md) · [Entwicklung](#entwicklung)
 
@@ -32,7 +32,7 @@ Höhenraster und kartierte Pisten bilden die Grundlage für die Hangprofile. Sta
 
 ## Schi und Rodel
 
-Auf **allen zwölf Schiabfahrten und sieben Slalomstrecken** wechselt **C** von der Verfolgerkamera zur Nahansicht, dann zur Helmkamera und zurück. Das geht schon im Countdown. Mit `Gipfelsturm.exe --schi --wengen --helmkamera` startest du zum Beispiel in Wengen mit Helmkamera. Auf der Rodel gibt es die Helmkamera auf der Streif. Auf den übrigen Rodelstrecken wechselst du zwischen Verfolgerkamera und Nahansicht. Mit `--schladming --helmkamera` ist die Helmsicht auf der Planai vorausgewählt. Im Slalom schaltet **H** auch in der Helmsicht zwischen goldener Linie und Minikarte mit Torvorschau um. Die Kamerawahl beeinflusst weder Fahrphysik noch Zeiten.
+Auf **allen zwölf Schiabfahrten und sieben Slalomstrecken** wechselt **C** von der Verfolgerkamera zur Nahansicht, dann zur Helmkamera und zurück. Das geht schon im Countdown. Mit `Diego-Alpin.exe --schi --wengen --helmkamera` startest du zum Beispiel in Wengen mit Helmkamera. Auf der Rodel gibt es die Helmkamera auf der Streif. Auf den übrigen Rodelstrecken wechselst du zwischen Verfolgerkamera und Nahansicht. Mit `--schladming --helmkamera` ist die Helmsicht auf der Planai vorausgewählt. Im Slalom schaltet **H** auch in der Helmsicht zwischen goldener Linie und Minikarte mit Torvorschau um. Die Kamerawahl beeinflusst weder Fahrphysik noch Zeiten.
 
 Auf den zwölf Schiabfahrten führen seitlich versetzte Tore auch auf flachen Gleitstücken zu Richtungswechseln. In **Beaver Creek** beschleunigst du auf Schi direkt aus dem Starthaus über die steilere Rampe im Flyway. Früh links zum ersten Tor ziehen und zum zweiten Tor rechts umlegen. Bis zum Steilhang bei The Brink geht die Rampe ins bisherige Profil über. In Kvitfjell vor dem Russisprung die Seite wechseln und die Schi vor dem Absprung gerade stellen.
 
@@ -69,7 +69,7 @@ Die Helmkamera folgt der Blickrichtung mit leichter Verzögerung und beim Abspru
 
 Alle zwölf Schiabfahrten und alle sieben Slaloms haben ein eigenes Zielstadion mit Tribünen und Auslauf. Die Stadionuhr stoppt an der Ziellinie. Danach schwingst du automatisch aus. Auf der Streif bremst die Rodel in einem flacheren Bogen. Mit **Enter** kannst du den Auslauf überspringen.
 
-Im Hauptmenü **S** drücken oder oben auf **Schi** bzw. **Rodel** klicken. Beim Doppelklick startet das Spiel mit Rodel, mit `Gipfelsturm.exe --schi` direkt im Schimodus. Für Schi und Rodel stehen jeweils zwölf Abfahrten, verschiedene Wetterlagen, Outfits, Zeitfahren, KI-Rennen und ein eigener KI-Weltcup zur Verfügung.
+Im Hauptmenü **S** drücken oder oben auf **Schi** bzw. **Rodel** klicken. Beim Doppelklick startet das Spiel mit Rodel, mit `Diego-Alpin.exe --schi` direkt im Schimodus. Für Schi und Rodel stehen jeweils zwölf Abfahrten, verschiedene Wetterlagen, Outfits, Zeitfahren, KI-Rennen und ein eigener KI-Weltcup zur Verfügung.
 
 Auf Schi stößt du dich beim Startsignal automatisch mit beiden Stöcken ab. Zwei kurze Schübe und Schlittschuhschritte folgen. Du kannst **W** schon beim Start halten. Die Figur geht nach dem Antauchen in die Hocke.
 
@@ -77,7 +77,7 @@ Sobald beide Schispitzen die Torlinie beim ersten Durchtritt zwischen den Innens
 
 Mit **W** in die Abfahrtshocke gehen und mit **A/D** aufkanten. Vor engen Toren aufrichten und mit **S** kurz querstellen. **Shift** kurz vor der Kante verkürzt die Flugphase. Nur beim Seidlalmsprung auf der Streif kannst du **Shift** auf Schi schon bis zu 1,2 Sekunden vor der Kante drücken. Auf allen Schiabfahrten fangen die Beine auch Landungen mit vollem Lenkeinschlag ab. Die Schi können kurz seitlich wegrutschen und greifen beim Strecken der Beine wieder. Ein harter Treffer gegen die Bande kann weiterhin zum Sturz führen. Beim Sturz lösen sich Schi und Stöcke, der Lauf endet sofort.
 
-**R** öffnet die Schiwerkstatt. Zur Auswahl stehen Allround (184 cm), Super-G (198 cm) und Abfahrt (218 cm). Universal eignet sich für wechselnde Bedingungen, Rennschliff für Eis und Neuschnee für weichen Schnee. Mit **P** die Feinabstimmung wählen. Schi haben eigene Spielstände unter `%LOCALAPPDATA%\Gipfelsturm` in den Ordnern `Schi`, `Bestzeiten-Schi` und `Weltcup-Schi`. Die bisherigen Rodeldaten bleiben erhalten. Die Outfits werden gemeinsam genutzt.
+**R** öffnet die Schiwerkstatt. Zur Auswahl stehen Allround (184 cm), Super-G (198 cm) und Abfahrt (218 cm). Universal eignet sich für wechselnde Bedingungen, Rennschliff für Eis und Neuschnee für weichen Schnee. Mit **P** die Feinabstimmung wählen. Schi haben eigene Spielstände unter `%LOCALAPPDATA%\Diego-Alpin` in den Ordnern `Schi`, `Bestzeiten-Schi` und `Weltcup-Schi`. Die bisherigen Rodeldaten bleiben erhalten. Die Outfits werden gemeinsam genutzt.
 
 ## Spiel
 
@@ -133,11 +133,11 @@ Alle Zeiten enthalten die Torstrafen. Gewertet wird auf Hundertstel. Die Punktef
 
 Bei älteren Schi-Weltcups übernimmt das Spiel für jeden abgeschlossenen Ort die bisherige Bestzeit jedes Fahrers. War erst der erste Lauf gespeichert, zählt er beim Laden als vollständige Abfahrt. Du setzt die Saison am nächsten Ort fort. Ältere Kalender mit fünf, sechs oder sieben Abfahrten ergänzt das Spiel um die fehlenden Stationen. Teilnehmer und ausgelostes Wetter bleiben erhalten.
 
-Auf dem Mac liegen die Spielstände standardmäßig in `~/Library/Application Support/Gipfelsturm`.
+Auf dem Mac liegen die Spielstände standardmäßig in `~/Library/Application Support/Diego-Alpin`.
 
-Unter Linux liegen Profile, persönliche Bestzeiten und KI-Saisons in `$XDG_DATA_HOME/Gipfelsturm`, normalerweise in `~/.local/share/Gipfelsturm`. Ein vorhandener absoluter Pfad in `LOCALAPPDATA` hat Vorrang. Die Optionen bleiben am bisherigen Speicherort.
+Unter Linux liegen Profile, persönliche Bestzeiten und KI-Saisons in `$XDG_DATA_HOME/Diego-Alpin`, normalerweise in `~/.local/share/Diego-Alpin`. Ein vorhandener absoluter Pfad in `LOCALAPPDATA` hat Vorrang. Die Optionen bleiben am bisherigen Speicherort.
 
-Unter Windows findest du deine Saisons in `%LOCALAPPDATA%\Gipfelsturm`. Die Ordner heißen `Weltcup` für die Rodel, `Weltcup-Schi` für die Schiabfahrt und `Weltcup-Slalom` für den Slalom. Der Spielstand enthält Wetterplan, abgeschlossene Läufe, Namen, Outfits und Zeiten. Das Spiel speichert beim Erstellen und nach jedem vollständig abgeschlossenen Lauf. Eine unterbrochene Fahrt beginnt erneut. Eine neue Saison archiviert die vorherige nach Bestätigung als Datei.
+Unter Windows findest du deine Saisons in `%LOCALAPPDATA%\Diego-Alpin`. Die Ordner heißen `Weltcup` für die Rodel, `Weltcup-Schi` für die Schiabfahrt und `Weltcup-Slalom` für den Slalom. Der Spielstand enthält Wetterplan, abgeschlossene Läufe, Namen, Outfits und Zeiten. Das Spiel speichert beim Erstellen und nach jedem vollständig abgeschlossenen Lauf. Eine unterbrochene Fahrt beginnt erneut. Eine neue Saison archiviert die vorherige nach Bestätigung als Datei.
 
 ## Wetter und Abstimmung
 
@@ -155,15 +155,15 @@ Im dynamischen Rennen beginnt die Fahrt in der Sonne, führt durch eine eisige N
 | 4 | Sprünge | 25 | 20 | 55 |
 | 5 | Tiefschnee | 45 | 10 | 45 |
 
-Gleiten reduziert den Fahrwiderstand. Kantengriff verbessert Seitenführung und Bremswirkung. Stabilität hilft beim Abfangen von Drifts, Landungen und im weichen Schnee. Verteile 100 Punkte in Fünferschritten. Bei vollem Budget zieht Plus fünf Punkte vom größten anderen Wert ab. Minus gibt gezielt Punkte frei. Die letzte bestätigte Verteilung für die Rodel liegt pro Fahrername, Strecke und Wetter unter `%LOCALAPPDATA%\Gipfelsturm\Rodel`.
+Gleiten reduziert den Fahrwiderstand. Kantengriff verbessert Seitenführung und Bremswirkung. Stabilität hilft beim Abfangen von Drifts, Landungen und im weichen Schnee. Verteile 100 Punkte in Fünferschritten. Bei vollem Budget zieht Plus fünf Punkte vom größten anderen Wert ab. Minus gibt gezielt Punkte frei. Die letzte bestätigte Verteilung für die Rodel liegt pro Fahrername, Strecke und Wetter unter `%LOCALAPPDATA%\Diego-Alpin\Rodel`.
 
 Im Weltcup steht das Wetter im Rennkalender. Deine Abstimmung kannst du vor jedem Lauf ändern.
 
 ## Fahrer und Outfit
 
-**F** im Hauptmenü oder `Gipfelsturm.exe --outfit` öffnet die 3D-Vorschau. Max, Lena, Toni und Nora stehen zur Wahl. Es gibt neun feste Jackenfarben, eine automatische Startfarbe, sechs Helme und fünf Brillenfarben. Die Pfeiltasten wechseln Kategorie und Auswahl. Mit A und D oder mit gedrückter linker Maustaste lässt sich die Figur drehen. C wechselt die Entfernung, Enter speichert und Esc verwirft die Vorschau. Die Einstellungen gelten pro lokalem Spielernamen. Die Fahrphysik bleibt gleich.
+**F** im Hauptmenü oder `Diego-Alpin.exe --outfit` öffnet die 3D-Vorschau. Max, Lena, Toni und Nora stehen zur Wahl. Es gibt neun feste Jackenfarben, eine automatische Startfarbe, sechs Helme und fünf Brillenfarben. Die Pfeiltasten wechseln Kategorie und Auswahl. Mit A und D oder mit gedrückter linker Maustaste lässt sich die Figur drehen. C wechselt die Entfernung, Enter speichert und Esc verwirft die Vorschau. Die Einstellungen gelten pro lokalem Spielernamen. Die Fahrphysik bleibt gleich.
 
-Das Spiel speichert vier Indizes je Name unter `%LOCALAPPDATA%\Gipfelsturm\Outfits`. Auch bei identischen Outfits hat jeder Fahrer eine eigene Startnummer.
+Das Spiel speichert vier Indizes je Name unter `%LOCALAPPDATA%\Diego-Alpin\Outfits`. Auch bei identischen Outfits hat jeder Fahrer eine eigene Startnummer.
 
 ## Spurrillen und Querwellen
 
@@ -185,7 +185,7 @@ In Bormio vor der eisigen Carcentina die Hocke lösen und früh umlegen. Vom Ciu
 
 In Garmisch die S-Kurve am Seele früh anfahren. Im Stegerwald wechseln die Tore schnell die Seite. Am Eishang die Rodel zum Seilbahnsprung gerade ausrichten und Shift drücken. Das Spiel zeigt anschließend die Flugweite. Nach dem weiß-blauen Portal zeigt die Anzeige das Gefälle unter der Rodel. Im Freien Fall beschleunigen und vor der Linkskurve zum Tauber-Schuss kurz anbremsen.
 
-Beim Rodeln bleiben Bestzeiten und Geister pro Strecke und Wetterlage unter `%LOCALAPPDATA%\Gipfelsturm\Bestzeiten` getrennt. Der bisherige Streif-Ordner bleibt erhalten. Die Streckendaten werden beim Kompilieren eingebettet.
+Beim Rodeln bleiben Bestzeiten und Geister pro Strecke und Wetterlage unter `%LOCALAPPDATA%\Diego-Alpin\Bestzeiten` getrennt. Der bisherige Streif-Ordner bleibt erhalten. Die Streckendaten werden beim Kompilieren eingebettet.
 
 In St. Moritz direkt im Starthaus in die Hocke gehen. Der Free Fall beginnt mit 100 % Gefälle. Vor der Haarnadel aufrichten, die Rodel auf der Traverse für den Seesprung ausrichten und die Kante mit Shift drücken. Vor dem Doppel-S kurz bremsen, damit du das zweite Tor noch erreichst.
 

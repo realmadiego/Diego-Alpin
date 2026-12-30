@@ -41,7 +41,7 @@ pub fn banners() -> image::GrayImage {
     // Vier Spalten mit je 28 Bannern. Das Format in alpine.wgsl mitführen.
     let mut out = image::GrayImage::new(4096, 7168);
     for (row, msg) in [
-        "GIPFELSTURM",
+        "DIEGO ALPIN",
         "ZIEL",
         "START",
         "ZWISCHENZEIT",

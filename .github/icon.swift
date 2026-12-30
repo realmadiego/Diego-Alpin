@@ -33,7 +33,7 @@ for size in [16, 32, 128, 256, 512] {
         peak([(25,49), (44,23), (59,49), (47,49), (43,40), (37,49)], .white)
         NSGraphicsContext.restoreGraphicsState()
         let suffix = scale == 1 ? "" : "@2x"
-        let file = "Gipfelsturm.iconset/icon_\(size)x\(size)\(suffix).png"
+        let file = "Diego-Alpin.iconset/icon_\(size)x\(size)\(suffix).png"
         try image.representation(using: .png, properties: [:])!.write(to: URL(fileURLWithPath: file))
     }
 }

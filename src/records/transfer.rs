@@ -88,7 +88,7 @@ impl Records {
         } else {
             "Alle-Fahrten"
         };
-        let stem = format!("Gipfelsturm_{mode}_{}", export::driver(&name));
+        let stem = format!("Diego-Alpin_{mode}_{}", export::driver(&name));
         let player = name.to_lowercase();
         let mut skipped = 0;
         let (file, count) = export::create(root, &stem, "gstpack", |file| {

@@ -28,7 +28,7 @@ pub fn data_dir() -> Option<PathBuf> {
         std::env::var_os("XDG_DATA_HOME").map(PathBuf::from),
         std::env::var_os("HOME").map(PathBuf::from),
     );
-    Some(path?.join("Gipfelsturm"))
+    Some(path?.join("Diego-Alpin"))
 }
 
 #[cfg(target_os = "linux")]

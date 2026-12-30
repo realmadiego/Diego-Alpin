@@ -62,7 +62,7 @@ pub(super) fn fence(m: &mut Mesh, s: f32, side: f32) {
     let y = Vec3::Y;
     let pad = padded(s, side);
     let panel = (s as usize / 5 + usize::from(side > 0.) * 3) % 8;
-    // Zeilen des Beschriftungsatlas für Streif, Kitzbühel und Gipfelsturm.
+    // Zeilen des Beschriftungsatlas für Streif, Kitzbühel und Diego Alpin.
     let (col, row) = match panel {
         0..=2 => (0xc91d31, 1.),
         3 | 4 => (0x12375a, 1.25),
